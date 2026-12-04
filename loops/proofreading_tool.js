@@ -61,6 +61,7 @@ function findRepeatedPhrases(words, phraseLength) {
   return repeatedPhrases;
 }
 
+// textsはwordsを要素にもつ2次元配列
 function analyzeTexts(texts, phraseLength) {
   if (texts.length === 0) {
     return [];
