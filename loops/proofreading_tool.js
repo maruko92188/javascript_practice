@@ -60,3 +60,22 @@ function findRepeatedPhrases(words, phraseLength) {
   }
   return repeatedPhrases;
 }
+
+function analyzeTexts(texts, phraseLength) {
+  if (texts.length === 0) {
+    return [];
+  }
+
+  const summaris = [];
+  for (const words of texts) {
+    const repeatedPhrases = findRepeatedPhrases(words, phraseLength);
+    const palindromeBreaks = findPalindromeBreaks(words);
+    const result = {
+      repeatedPhrases,
+      palindromeBreaks
+    };
+    summaries.push(result);
+  }
+  return summaris;
+}
+
